@@ -3,24 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0d0d12">
-  <meta name="description" content="Theatre lighting, live sound, technical direction and event equipment hire in Mysuru, Karnataka.">
-  <title>MM Lights &amp; Sounds — Make every moment feel alive</title>
+  <meta name="theme-color" content="#130e13">
+  <meta name="description" content="Lighting, live sound and technical direction for Kannada theatre, Mysuru nataka and cultural stages.">
+  <title>MM Lights &amp; Sounds | Mysuru Rangabhumi</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: dark;
-      --ink: #0d0d12;
-      --panel: #14141b;
-      --panel-light: #1b1a21;
+      --ink: #130e13;
+      --panel: #1a141a;
+      --panel-light: #241a20;
       --gold: #d4af37;
       --gold-light: #f0d98a;
-      --paper: #f5f5f7;
-      --muted: #a7a5ae;
-      --line: rgba(245, 245, 247, .12);
-      --serif: "Playfair Display", Georgia, serif;
+      --silk: #762b3a;
+      --sandalwood: #b77c52;
+      --paper: #f5efe5;
+      --muted: #b7aab0;
+      --line: rgba(245, 231, 211, .13);
+      --serif: "Cormorant Garamond", Georgia, serif;
       --sans: "Inter", Arial, sans-serif;
       --page: min(1180px, calc(100% - 48px));
     }
@@ -34,6 +36,7 @@
       font: 16px/1.65 var(--sans);
       -webkit-font-smoothing: antialiased;
     }
+    html[lang="kn"] { --serif: "Noto Serif Kannada", Georgia, serif; }
     html[lang="kn"] body { font-family: "Noto Sans Kannada", var(--sans); }
     body::selection { color: var(--ink); background: var(--gold-light); }
     img { display: block; width: 100%; }
@@ -53,7 +56,8 @@
       letter-spacing: .18em;
       text-transform: uppercase;
     }
-    .eyebrow::before { width: 25px; height: 1px; background: var(--gold); content: ""; }
+    .eyebrow::before { width: 8px; height: 8px; border: 1px solid var(--gold); transform: rotate(45deg); content: ""; }
+    .eyebrow::after { width: 18px; height: 1px; background: var(--gold); content: ""; }
     .section { padding: 112px 0; }
     .section-heading { max-width: 720px; margin-bottom: 48px; }
     .section-heading h2 {
@@ -94,7 +98,7 @@
       border-bottom: 1px solid transparent;
       transition: background .3s, border-color .3s;
     }
-    .nav.scrolled { border-color: var(--line); background: #0d0d12eF; backdrop-filter: blur(16px); }
+    .nav.scrolled { border-color: var(--line); background: #130e13ef; backdrop-filter: blur(16px); }
     .nav-inner { width: var(--page); height: 100%; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; }
     .brand { display: inline-flex; align-items: center; gap: 11px; flex: 0 0 auto; }
     .brand-mark {
@@ -125,14 +129,14 @@
       min-height: min(850px, 100svh);
       align-items: center;
       overflow: hidden;
-      background: #131219;
+      background: #1b1018;
     }
     .hero::before {
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(90deg, rgba(10, 10, 15, .95) 0%, rgba(10, 10, 15, .76) 42%, rgba(10, 10, 15, .18) 100%),
-        linear-gradient(0deg, var(--ink) 0%, transparent 25%, transparent 78%, #0d0d1244 100%),
+        linear-gradient(90deg, rgba(19, 12, 18, .96) 0%, rgba(38, 17, 26, .79) 43%, rgba(19, 12, 18, .17) 100%),
+        linear-gradient(0deg, var(--ink) 0%, transparent 25%, transparent 78%, #130e1344 100%),
         url("https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=2200&q=85") center 48%/cover;
       content: "";
       transform: scale(1.02);
@@ -144,15 +148,19 @@
       right: 12%;
       width: min(40vw, 600px);
       height: 95%;
-      background: linear-gradient(180deg, #f8d8772c 0%, #f8d87705 65%, transparent 100%);
+      background: linear-gradient(180deg, #f8d8773b 0%, #c7653920 55%, transparent 100%);
       clip-path: polygon(42% 0, 58% 0, 100% 100%, 0 100%);
       filter: blur(28px);
       pointer-events: none;
       content: "";
     }
-    .hero-content { position: relative; z-index: 1; width: var(--page); margin: 74px auto 40px; }
-    .hero-copy { max-width: 760px; }
-    .hero h1 { max-width: 760px; margin: 24px 0 20px; font: 500 clamp(3.35rem, 8.7vw, 7.3rem)/.99 var(--serif); letter-spacing: -.055em; }
+    .palace-art { position: absolute; z-index: 1; right: 1%; bottom: 0; width: min(62vw, 820px); max-height: 74%; color: var(--gold-light); opacity: .31; filter: drop-shadow(0 0 32px #9f3c3b35); pointer-events: none; }
+    .palace-art .palace-shadow { fill: #762b3a99; stroke: currentColor; stroke-width: 2; }
+    .palace-art .palace-line { fill: none; stroke: currentColor; stroke-width: 2; }
+    .palace-art .palace-detail { fill: currentColor; opacity: .68; }
+    .hero-content { position: relative; z-index: 2; width: var(--page); margin: 74px auto 40px; }
+    .hero-copy { max-width: 800px; }
+    .hero h1 { max-width: 800px; margin: 24px 0 20px; font: 600 clamp(3.35rem, 8.3vw, 7rem)/.95 var(--serif); letter-spacing: -.045em; }
     .hero h1 em { color: var(--gold-light); font-style: normal; }
     .hero-copy > p { max-width: 535px; color: #d1cfd3; font-size: clamp(1rem, 1.55vw, 1.16rem); }
     .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
@@ -164,7 +172,7 @@
     @keyframes hero-arrive { from { opacity: .45; transform: scale(1.08); } to { opacity: 1; transform: scale(1.02); } }
 
     /* Intro strip */
-    .intro-strip { border-block: 1px solid var(--line); background: #111117; }
+    .intro-strip { border-block: 1px solid #d4af3750; background: linear-gradient(90deg, #1d1219, #171117 50%, #1d1219); }
     .intro-inner { display: grid; grid-template-columns: repeat(3, 1fr); }
     .intro-item { display: flex; align-items: center; gap: 16px; min-height: 105px; padding: 18px 30px; border-right: 1px solid var(--line); }
     .intro-item:first-child { padding-left: 0; }
@@ -179,8 +187,8 @@
     .story-main { position: absolute; inset: 0 12% 9% 0; overflow: hidden; }
     .story-main img { height: 100%; object-fit: cover; filter: saturate(.72); }
     .story-main::after { position: absolute; inset: 0; background: linear-gradient(0deg, #0d0d1280, transparent 65%); content: ""; }
-    .story-frame { position: absolute; inset: 8% 2% 0 13%; border: 1px solid #d4af3780; pointer-events: none; }
-    .story-stamp { position: absolute; right: 0; bottom: 0; z-index: 1; width: 165px; padding: 21px; background: var(--gold); color: var(--ink); }
+    .story-frame { position: absolute; inset: 8% 2% 0 13%; border: 1px solid #d4af3780; border-radius: 48% 48% 0 0 / 13% 13% 0 0; pointer-events: none; }
+    .story-stamp { position: absolute; right: 0; bottom: 0; z-index: 1; width: 165px; padding: 21px; border-top: 2px solid var(--gold-light); background: var(--silk); color: var(--paper); }
     .story-stamp b { display: block; font: 500 2rem var(--serif); }
     .story-stamp span { font-size: .66rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .story-copy h2 { margin: 14px 0 20px; font: 500 clamp(2.5rem, 5vw, 4.2rem)/1.08 var(--serif); letter-spacing: -.04em; }
@@ -194,7 +202,7 @@
     .founder-note b { color: var(--gold-light); }
 
     /* Services */
-    .services-section { background: #111117; }
+    .services-section { background: #171117; }
     .services-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
     .service-card {
       position: relative;
@@ -202,13 +210,13 @@
       padding: 29px 24px;
       overflow: hidden;
       border: 1px solid var(--line);
-      background: linear-gradient(145deg, #1a1921, #131319);
+      background: linear-gradient(145deg, #241a20, #171117);
       transition: border-color .3s, transform .3s, box-shadow .3s;
     }
     .service-card::after { position: absolute; right: -80px; bottom: -100px; width: 210px; height: 210px; border-radius: 50%; background: #d4af3716; filter: blur(35px); content: ""; transition: background .3s; }
     .service-card:hover { transform: translateY(-5px); border-color: #d4af3780; box-shadow: 0 15px 50px #0005; }
     .service-card:hover::after { background: #d4af3730; }
-    .service-icon { display: grid; width: 48px; height: 48px; place-items: center; margin-bottom: 35px; border: 1px solid #d4af3760; color: var(--gold-light); }
+    .service-icon { display: grid; width: 48px; height: 48px; place-items: center; margin-bottom: 35px; border: 1px solid #d4af3760; border-radius: 50% 50% 2px 2px; color: var(--gold-light); }
     .service-icon svg { width: 23px; height: 23px; }
     .service-card h3 { margin: 0 0 9px; font: 500 1.28rem var(--serif); }
     .service-card p { margin: 0; color: var(--muted); font-size: .81rem; }
@@ -239,7 +247,7 @@
     .gallery-card[hidden] { display: none; }
 
     /* Process */
-    .process-section { background: #111117; }
+    .process-section { background: #171117; }
     .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; }
     .process-card { position: relative; min-height: 310px; overflow: hidden; background: var(--panel); }
     .process-card img { height: 100%; position: absolute; inset: 0; object-fit: cover; filter: saturate(.55) brightness(.63); transition: transform .5s, filter .4s; }
@@ -263,8 +271,8 @@
     .inventory-footnote { margin: 0; padding: 0 25px 23px; color: var(--muted); font-size: .7rem; }
 
     /* Contact */
-    .contact-section { position: relative; overflow: hidden; background: #111117; }
-    .contact-section::before { position: absolute; top: -150px; left: -180px; width: 480px; height: 480px; border-radius: 50%; background: #d4af3715; filter: blur(80px); content: ""; }
+    .contact-section { position: relative; overflow: hidden; background: #171117; }
+    .contact-section::before { position: absolute; top: -150px; left: -180px; width: 480px; height: 480px; border-radius: 50%; background: #a33a4b29; filter: blur(80px); content: ""; }
     .contact-grid { position: relative; display: grid; grid-template-columns: .85fr 1.15fr; gap: 75px; }
     .contact-copy h2 { margin: 14px 0 18px; font: 500 clamp(2.7rem, 5.2vw, 4.6rem)/1.04 var(--serif); letter-spacing: -.04em; }
     .contact-copy > p { max-width: 390px; color: var(--muted); }
@@ -328,13 +336,14 @@
         gap: 0;
         padding: 8px 18px 18px;
         border-bottom: 1px solid var(--line);
-        background: #0d0d12f7;
+        background: #130e13f7;
       }
       .nav-links.open { display: grid; }
       .nav-links a { padding: 12px 4px; border-bottom: 1px solid var(--line); font-size: .85rem; }
       .language button { padding: 5px 7px; font-size: .64rem; }
       .hero { min-height: 750px; min-height: 94svh; }
-      .hero::before { background-position: 57% center; background-image: linear-gradient(90deg, #0a0a0fe8, #0a0a0f75 75%, #0a0a0f55), linear-gradient(0deg, var(--ink) 0%, transparent 35%, #0d0d1244 100%), url("https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1500&q=80"); }
+      .hero::before { background-position: 57% center; background-image: linear-gradient(90deg, #130e13ed, #26111ab8 75%, #130e1370), linear-gradient(0deg, var(--ink) 0%, transparent 35%, #130e1344 100%), url("https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=1500&q=80"); }
+      .palace-art { right: -25%; width: 105%; max-height: 48%; opacity: .18; }
       .hero-content { margin-top: 70px; }
       .hero h1 { font-size: clamp(3.2rem, 13vw, 5.4rem); }
       .hero-meta { gap: 13px 20px; margin-top: 38px; }
@@ -387,7 +396,7 @@
     <nav class="nav-inner" aria-label="Main navigation">
       <a class="brand" href="#top" aria-label="MM Lights and Sounds home">
         <span class="brand-mark">MM</span>
-        <span class="brand-name">LIGHTS &amp; SOUNDS<small>MYSURU · KARNATAKA</small></span>
+        <span class="brand-name">LIGHTS &amp; SOUNDS<small>MYSURU · RANGABHUMI</small></span>
       </a>
       <div class="nav-links" id="navLinks">
         <a href="#story" data-en="Our story" data-kn="ನಮ್ಮ ಕಥೆ">Our story</a>
@@ -412,18 +421,27 @@
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
+      <svg class="palace-art" viewBox="0 0 760 520" aria-hidden="true" focusable="false">
+        <path class="palace-shadow" d="M42 498V292h72v-47h43v-70l27-27 27 27v70h43v-51l46-39 46 39v51h39V200h38v-64c0-37 26-65 57-85 31 20 57 48 57 85v64h38v45h43v-51l46-39 46 39v51h43v-70l27-27 27 27v70h72v206Z"/>
+        <path class="palace-line" d="M35 498h690M58 471h644M114 292h532M157 245h447M242 296V239l56-47 56 47v57m108 0V200h38v-64c0-37 26-65 57-85 31 20 57 48 57 85v64h38v96M421 200h191"/>
+        <path class="palace-line" d="M340 498V380c0-38 18-61 40-61s40 23 40 61v118M105 498V355c0-28 15-46 34-46s34 18 34 46v143m448 0V355c0-28 15-46 34-46s34 18 34 46v143M207 498V379c0-25 13-41 29-41s29 16 29 41v119m259 0V379c0-25 13-41 29-41s29 16 29 41v119"/>
+        <path class="palace-line" d="M151 245v-70l33-35 33 35v70m386 0v-70l33-35 33 35v70M263 244v-52l45-39 45 39v52M405 200v-64c0-37 26-65 57-85 31 20 57 48 57 85v64"/>
+        <path class="palace-detail" d="M451 132h22v-45h-22zm-298 99h10v-39h-10zm430 0h10v-39h-10zM286 284h24v-8h-24zm165 0h24v-8h-24z"/>
+        <circle class="palace-line" cx="462" cy="50" r="8"/>
+        <path class="palace-line" d="M452 52h20m-10-12v20M179 129l5-13 5 13 13 5-13 5-5 13-5-13-13-5zm550 0 5-13 5 13 13 5-13 5-5 13-5-13-13-5z"/>
+      </svg>
       <div class="hero-content">
         <div class="hero-copy">
-          <span class="eyebrow" data-en="Theatre · Live events · Mysuru" data-kn="ರಂಗಭೂಮಿ · ನೇರ ಕಾರ್ಯಕ್ರಮಗಳು · ಮೈಸೂರು">Theatre · Live events · Mysuru</span>
-          <h1 id="hero-title"><span data-en="Illuminating Stories." data-kn="ಕಥೆಗಳಿಗೆ ಬೆಳಕು.">Illuminating Stories.</span><br><em data-en="Amplifying Emotion." data-kn="ಭಾವನೆಗಳಿಗೆ ಧ್ವನಿ.">Amplifying Emotion.</em></h1>
-          <p data-en="Thoughtful lighting, crystal-clear sound and steady technical direction for the moments that deserve to be remembered." data-kn="ನೆನಪಿನಲ್ಲಿ ಉಳಿಯುವ ಕ್ಷಣಗಳಿಗೆ ಸೂಕ್ಷ್ಮ ಬೆಳಕು, ಸ್ಪಷ್ಟ ಧ್ವನಿ ಮತ್ತು ನಿಖರ ತಾಂತ್ರಿಕ ನಿರ್ವಹಣೆ.">Thoughtful lighting, crystal-clear sound and steady technical direction for the moments that deserve to be remembered.</p>
+          <span class="eyebrow" data-en="Mysuru Rangabhumi · Kannada theatre" data-kn="ಮೈಸೂರು ರಂಗಭೂಮಿ · ಕನ್ನಡ ನಾಟಕ">Mysuru Rangabhumi · Kannada theatre</span>
+          <h1 id="hero-title"><span data-en="Stories of Mysuru." data-kn="ಮೈಸೂರಿನ ಕಥೆಗಳು.">Stories of Mysuru.</span><br><em data-en="Lit for the Rangabhumi." data-kn="ರಂಗಕ್ಕೆ ಬೆಳಕು.">Lit for the Rangabhumi.</em></h1>
+          <p data-en="For Kannada nataka, Mysuru's theatre circles and cultural stages—thoughtful light for every scene, clear sound for every word." data-kn="ಕನ್ನಡ ನಾಟಕ, ಮೈಸೂರಿನ ರಂಗತಂಡಗಳು ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ವೇದಿಕೆಗಳಿಗಾಗಿ—ಪ್ರತಿ ದೃಶ್ಯಕ್ಕೂ ಬೆಳಕು, ಪ್ರತಿ ಮಾತಿಗೂ ಸ್ಪಷ್ಟ ಧ್ವನಿ.">For Kannada nataka, Mysuru's theatre circles and cultural stages—thoughtful light for every scene, clear sound for every word.</p>
           <div class="hero-buttons">
             <a class="button" href="#contact"><span data-en="Book a consultation" data-kn="ಸಮಾಲೋಚನೆ ಕಾಯ್ದಿರಿಸಿ">Book a consultation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
             <a class="button button-outline" href="#services" data-en="Explore our services" data-kn="ನಮ್ಮ ಸೇವೆಗಳನ್ನು ನೋಡಿ">Explore our services</a>
           </div>
           <div class="hero-meta">
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Based in Mysuru, Karnataka" data-kn="ಮೈಸೂರು, ಕರ್ನಾಟಕ">Based in Mysuru, Karnataka</span></span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m12 3 2.6 5.3 5.9.9-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.9L12 3Z"/></svg><span data-en="Made for live performance" data-kn="ನೇರ ಪ್ರದರ್ಶನಗಳಿಗಾಗಿ">Made for live performance</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span data-en="Mysuru, Karnataka" data-kn="ಮೈಸೂರು, ಕರ್ನಾಟಕ">Mysuru, Karnataka</span></span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m12 3 2.6 5.3 5.9.9-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.9L12 3Z"/></svg><span data-en="For Kannada theatre &amp; live arts" data-kn="ಕನ್ನಡ ರಂಗಭೂಮಿ ಮತ್ತು ನೇರ ಕಲೆಗೆ">For Kannada theatre &amp; live arts</span></span>
           </div>
         </div>
       </div>
@@ -432,9 +450,9 @@
 
     <div class="intro-strip">
       <div class="wrap intro-inner">
-        <div class="intro-item"><span class="intro-number">01</span><span><strong data-en="Designed around your story" data-kn="ನಿಮ್ಮ ಕಥೆಗೆ ತಕ್ಕ ವಿನ್ಯಾಸ">Designed around your story</strong><small data-en="Every cue has a purpose" data-kn="ಪ್ರತಿ ಸೂಚನೆಗೂ ಒಂದು ಉದ್ದೇಶ">Every cue has a purpose</small></span></div>
-        <div class="intro-item"><span class="intro-number">02</span><span><strong data-en="One crew, one clear plan" data-kn="ಒಂದು ತಂಡ, ಸ್ಪಷ್ಟ ಯೋಜನೆ">One crew, one clear plan</strong><small data-en="From first sketch to final bow" data-kn="ಮೊದಲ ವಿನ್ಯಾಸದಿಂದ ಅಂತಿಮ ನಮಸ್ಕಾರದವರೆಗೆ">From first sketch to final bow</small></span></div>
-        <div class="intro-item"><span class="intro-number">03</span><span><strong data-en="Local, responsive, reliable" data-kn="ಸ್ಥಳೀಯ, ಸ್ಪಂದಿಸುವ, ನಂಬಿಕಸ್ಥ">Local, responsive, reliable</strong><small data-en="Serving Mysuru and beyond" data-kn="ಮೈಸೂರು ಮತ್ತು ಸುತ್ತಮುತ್ತ ಸೇವೆ">Serving Mysuru and beyond</small></span></div>
+        <div class="intro-item"><span class="intro-number">01</span><span><strong data-en="Kannada dialogue, clearly heard" data-kn="ಕನ್ನಡ ಸಂಭಾಷಣೆ ಸ್ಪಷ್ಟವಾಗಿ">Kannada dialogue, clearly heard</strong><small data-en="Sound tuned for the spoken word" data-kn="ಮಾತಿನ ಸ್ಪಷ್ಟತೆಗೆ ತಕ್ಕ ಧ್ವನಿ">Sound tuned for the spoken word</small></span></div>
+        <div class="intro-item"><span class="intro-number">02</span><span><strong data-en="Stage pictures with purpose" data-kn="ಅರ್ಥಪೂರ್ಣ ವೇದಿಕೆ ಬೆಳಕು">Stage pictures with purpose</strong><small data-en="Cues shaped around each scene" data-kn="ಪ್ರತಿ ದೃಶ್ಯಕ್ಕೆ ಹೊಂದುವ ಬೆಳಕಿನ ಸೂಚನೆ">Cues shaped around each scene</small></span></div>
+        <div class="intro-item"><span class="intro-number">03</span><span><strong data-en="Mysuru's theatre community" data-kn="ಮೈಸೂರಿನ ರಂಗಸಮುದಾಯ">Mysuru's theatre community</strong><small data-en="For nataka, festivals &amp; cultural stages" data-kn="ನಾಟಕ, ಉತ್ಸವ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ವೇದಿಕೆಗಳಿಗೆ">For nataka, festivals &amp; cultural stages</small></span></div>
       </div>
     </div>
 
@@ -446,13 +464,13 @@
           <div class="story-stamp"><b>MM</b><span data-en="Mysuru · Karnataka" data-kn="ಮೈಸೂರು · ಕರ್ನಾಟಕ">Mysuru · Karnataka</span></div>
         </div>
         <div class="story-copy reveal">
-          <span class="eyebrow" data-en="Founders &amp; legacy" data-kn="ಸ್ಥಾಪಕರು ಮತ್ತು ಪರಂಪರೆ">Founders &amp; legacy</span>
-          <h2 class="serif" data-en="A cue can change everything." data-kn="ಒಂದು ಬೆಳಕಿನ ಸೂಚನೆ ಎಲ್ಲವನ್ನೂ ಬದಲಿಸಬಹುದು.">A cue can change everything.</h2>
-          <p data-en="We bring the craft of backstage work into the spotlight—pairing careful preparation with the calm, collaborative spirit live performance calls for." data-kn="ತೆರೆ ಹಿಂದಿನ ಕೌಶಲ್ಯವನ್ನು ಮುನ್ನೆಲೆಗೆ ತರುತ್ತೇವೆ—ನಿಖರ ಸಿದ್ಧತೆಯನ್ನು ನೇರ ಪ್ರದರ್ಶನಕ್ಕೆ ಬೇಕಾದ ಶಾಂತ, ಸಹಯೋಗದ ಮನೋಭಾವದೊಂದಿಗೆ ಜೋಡಿಸುತ್ತೇವೆ.">We bring the craft of backstage work into the spotlight—pairing careful preparation with the calm, collaborative spirit live performance calls for.</p>
+          <span class="eyebrow" data-en="Mysuru's theatre heritage" data-kn="ಮೈಸೂರಿನ ರಂಗಪರಂಪರೆ">Mysuru's theatre heritage</span>
+          <h2 class="serif" data-en="A city of stories. A stage for every voice." data-kn="ಕಥೆಗಳ ನಗರ. ಪ್ರತಿ ಧ್ವನಿಗೂ ಒಂದು ರಂಗ.">A city of stories. A stage for every voice.</h2>
+          <p data-en="Mysuru's theatre culture—from Kannada nataka groups and community festivals to institutions such as Rangayana—deserves technical craft rooted in the performance. We help each story find its light and each voice reach the last row." data-kn="ಕನ್ನಡ ನಾಟಕ ತಂಡಗಳು, ಸಮುದಾಯದ ಉತ್ಸವಗಳು ಮತ್ತು ರಂಗಾಯಣದಂತಹ ಸಂಸ್ಥೆಗಳಿಂದ ಸಮೃದ್ಧವಾದ ಮೈಸೂರಿನ ರಂಗಸಂಸ್ಕೃತಿಗೆ, ಪ್ರದರ್ಶನದ ಭಾವ ಅರಿಯುವ ತಾಂತ್ರಿಕ ಕೌಶಲ್ಯ ಅಗತ್ಯ. ಪ್ರತಿ ಕಥೆಗೆ ಬೆಳಕು, ಪ್ರತಿ ಧ್ವನಿಗೆ ಕೊನೆಯ ಸಾಲಿನವರೆಗೂ ಸ್ಪಷ್ಟತೆ ನೀಡುತ್ತೇವೆ.">Mysuru's theatre culture—from Kannada nataka groups and community festivals to institutions such as Rangayana—deserves technical craft rooted in the performance. We help each story find its light and each voice reach the last row.</p>
           <div class="story-values">
-            <div class="story-value"><span class="check">✦</span><span><strong data-en="Built around the performance" data-kn="ಪ್ರದರ್ಶನವೇ ಕೇಂದ್ರಬಿಂದು">Built around the performance</strong><span data-en="Lighting and sound shaped to serve the script, performers and audience." data-kn="ನಾಟಕ, ಕಲಾವಿದರು ಮತ್ತು ಪ್ರೇಕ್ಷಕರಿಗೆ ತಕ್ಕ ಬೆಳಕು ಮತ್ತು ಧ್ವನಿ.">Lighting and sound shaped to serve the script, performers and audience.</span></span></div>
-            <div class="story-value"><span class="check">✦</span><span><strong data-en="A collaborative crew" data-kn="ಸಹಯೋಗದ ತಂಡ">A collaborative crew</strong><span data-en="We coordinate closely with directors, organisers and venue teams." data-kn="ನಿರ್ದೇಶಕರು, ಆಯೋಜಕರು ಮತ್ತು ವೇದಿಕೆ ತಂಡಗಳೊಂದಿಗೆ ನಿಕಟ ಸಮನ್ವಯ.">We coordinate closely with directors, organisers and venue teams.</span></span></div>
-            <div class="story-value"><span class="check">✦</span><span><strong data-en="Mysuru at heart" data-kn="ಮನದಲ್ಲಿ ಮೈಸೂರು">Mysuru at heart</strong><span data-en="Local understanding for theatre, drama and cultural events across the region." data-kn="ಪ್ರದೇಶದ ರಂಗಭೂಮಿ, ನಾಟಕ ಮತ್ತು ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳ ಸ್ಥಳೀಯ ಅರಿವು.">Local understanding for theatre, drama and cultural events across the region.</span></span></div>
+            <div class="story-value"><span class="check">✦</span><span><strong data-en="Words deserve to be heard" data-kn="ಪ್ರತಿ ಮಾತೂ ಕೇಳಿಸಬೇಕು">Words deserve to be heard</strong><span data-en="Balanced live sound that keeps Kannada dialogue clear and natural." data-kn="ಕನ್ನಡ ಸಂಭಾಷಣೆಯ ಸಹಜತೆ ಮತ್ತು ಸ್ಪಷ್ಟತೆ ಉಳಿಸುವ ಸಮತೋಲಿತ ಧ್ವನಿ.">Balanced live sound that keeps Kannada dialogue clear and natural.</span></span></div>
+            <div class="story-value"><span class="check">✦</span><span><strong data-en="Made with the nataka team" data-kn="ನಾಟಕ ತಂಡದೊಂದಿಗೆ ರೂಪಿಸಿದ ಬೆಳಕು">Made with the nataka team</strong><span data-en="Cues and transitions follow the director's rhythm, not a preset template." data-kn="ಪೂರ್ವನಿಗದಿತ ಮಾದರಿಯಲ್ಲ; ನಿರ್ದೇಶಕರ ಲಯಕ್ಕೆ ತಕ್ಕ ಬೆಳಕಿನ ಸೂಚನೆ ಮತ್ತು ಬದಲಾವಣೆಗಳು.">Cues and transitions follow the director's rhythm, not a preset template.</span></span></div>
+            <div class="story-value"><span class="check">✦</span><span><strong data-en="Rooted in Mysuru" data-kn="ಮೈಸೂರಿನ ಮಣ್ಣಿನ ನಂಟು">Rooted in Mysuru</strong><span data-en="For intimate plays, repertory stages and the city's festival grounds." data-kn="ಸಣ್ಣ ರಂಗಪ್ರಯೋಗಗಳಿಂದ ರೆಪರ್ಟರಿ ವೇದಿಕೆ, ನಗರದ ಉತ್ಸವದಂಗಳದವರೆಗೆ.">For intimate plays, repertory stages and the city's festival grounds.</span></span></div>
           </div>
           <a class="text-link" href="#contact"><span data-en="Tell us what you're creating" data-kn="ನಿಮ್ಮ ಯೋಜನೆಯ ಬಗ್ಗೆ ತಿಳಿಸಿ">Tell us what you're creating</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
           <div class="founder-note"><b data-en="Founder profiles" data-kn="ಸ್ಥಾಪಕರ ಪರಿಚಯ">Founder profiles</b><span data-en=" — Add founder names, portraits, Rangayana / festival experience and landmark productions here before publishing." data-kn=" — ಪ್ರಕಟಿಸುವ ಮೊದಲು ಸ್ಥಾಪಕರ ಹೆಸರು, ಚಿತ್ರ, ರಂಗಾಯಣ / ಉತ್ಸವ ಅನುಭವ ಮತ್ತು ಪ್ರಮುಖ ನಿರ್ಮಾಣಗಳನ್ನು ಇಲ್ಲಿ ಸೇರಿಸಿ."> — Add founder names, portraits, Rangayana / festival experience and landmark productions here before publishing.</span></div>
@@ -464,24 +482,24 @@
       <div class="wrap">
         <div class="section-heading reveal">
           <span class="eyebrow" data-en="What we do" data-kn="ನಮ್ಮ ಸೇವೆಗಳು">What we do</span>
-          <h2 data-en="Everything the moment needs." data-kn="ಆ ಕ್ಷಣಕ್ಕೆ ಬೇಕಾದ ಎಲ್ಲವೂ.">Everything the moment needs.</h2>
-          <p data-en="From the first lighting plot to the final sound check, we make the technical side feel effortless." data-kn="ಮೊದಲ ಬೆಳಕಿನ ವಿನ್ಯಾಸದಿಂದ ಅಂತಿಮ ಧ್ವನಿ ಪರೀಕ್ಷೆಯವರೆಗೆ, ತಾಂತ್ರಿಕ ನಿರ್ವಹಣೆಯನ್ನು ಸುಗಮಗೊಳಿಸುತ್ತೇವೆ.">From the first lighting plot to the final sound check, we make the technical side feel effortless.</p>
+          <h2 data-en="Stagecraft that listens to the story." data-kn="ಕಥೆಯ ಭಾವ ಅರಿಯುವ ವೇದಿಕೆ ಕಲೆ.">Stagecraft that listens to the story.</h2>
+          <p data-en="For Kannada nataka, dance-drama and Mysuru's cultural stages—technical detail should support the artists, never steal the scene." data-kn="ಕನ್ನಡ ನಾಟಕ, ನೃತ್ಯನಾಟಕ ಮತ್ತು ಮೈಸೂರಿನ ಸಾಂಸ್ಕೃತಿಕ ವೇದಿಕೆಗಳಿಗೆ—ತಾಂತ್ರಿಕ ಕೌಶಲ್ಯ ಕಲಾವಿದರಿಗೆ ಬೆಂಬಲವಾಗಲಿ, ದೃಶ್ಯವನ್ನು ಮೀರಿಸದಿರಲಿ.">For Kannada nataka, dance-drama and Mysuru's cultural stages—technical detail should support the artists, never steal the scene.</p>
         </div>
         <div class="services-grid">
           <article class="service-card reveal">
             <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M9 18h6m-5 3h4m-2-19a7 7 0 0 0-4 12.7c.8.6 1 1.1 1 2.3h6c0-1.2.2-1.7 1-2.3A7 7 0 0 0 12 2Z"/><path d="M12 5v4m-3 0 3 3 3-3"/></svg></div>
             <h3 data-en="Theatrical lighting design" data-kn="ರಂಗಭೂಮಿ ಬೆಳಕಿನ ವಿನ್ಯಾಸ">Theatrical lighting design</h3>
-            <p data-en="Mood, movement and meaning—crafted with considered cues, follow-spots and layered stage washes." data-kn="ಭಾವ, ಚಲನೆ ಮತ್ತು ಅರ್ಥ—ಸೂಕ್ಷ್ಮ ಸೂಚನೆ, ಫಾಲೋ-ಸ್ಪಾಟ್ ಮತ್ತು ಹಂತ ಹಂತದ ವೇದಿಕೆ ಬೆಳಕು.">Mood, movement and meaning—crafted with considered cues, follow-spots and layered stage washes.</p>
+            <p data-en="Shape each nataka scene with warm washes, focused follow-spots and cues timed to the actors' movement." data-kn="ಪ್ರತಿ ನಾಟಕದ ದೃಶ್ಯಕ್ಕೆ ಬೆಚ್ಚಗಿನ ಬೆಳಕು, ಫಾಲೋ-ಸ್ಪಾಟ್ ಮತ್ತು ಕಲಾವಿದರ ಚಲನೆಗೆ ತಕ್ಕ ಸೂಚನೆ.">Shape each nataka scene with warm washes, focused follow-spots and cues timed to the actors' movement.</p>
           </article>
           <article class="service-card reveal">
             <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3v18m-4-7a4 4 0 0 1 8 0m-12 0a8 8 0 0 1 16 0M3 19a12 12 0 0 1 18 0"/></svg></div>
             <h3 data-en="Live stage sound" data-kn="ನೇರ ವೇದಿಕೆ ಧ್ವನಿ">Live stage sound</h3>
-            <p data-en="Clear speech and balanced acoustics, with wireless lapel and headset microphone options." data-kn="ಸ್ಪಷ್ಟ ಮಾತು ಮತ್ತು ಸಮತೋಲಿತ ಧ್ವನಿ—ವೈರ್‌ಲೆಸ್ ಲ್ಯಾಪೆಲ್ ಹಾಗೂ ಹೆಡ್‌ಸೆಟ್ ಮೈಕ್ ಆಯ್ಕೆಗಳೊಂದಿಗೆ.">Clear speech and balanced acoustics, with wireless lapel and headset microphone options.</p>
+            <p data-en="Keep Kannada dialogue, live music and every cue clear across the hall, with careful mic and acoustic tuning." data-kn="ಕನ್ನಡ ಸಂಭಾಷಣೆ, ನೇರ ಸಂಗೀತ ಮತ್ತು ಪ್ರತಿ ಸೂಚನೆಯೂ ಸಭಾಂಗಣದಾದ್ಯಂತ ಸ್ಪಷ್ಟವಾಗಲು ಮೈಕ್ ಹಾಗೂ ಧ್ವನಿ ಹೊಂದಾಣಿಕೆ.">Keep Kannada dialogue, live music and every cue clear across the hall, with careful mic and acoustic tuning.</p>
           </article>
           <article class="service-card reveal">
             <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 19V5m0 14h16M7 15l4-5 3 3 5-7"/><circle cx="7" cy="15" r="1"/><circle cx="11" cy="10" r="1"/><circle cx="14" cy="13" r="1"/><circle cx="19" cy="6" r="1"/></svg></div>
             <h3 data-en="Technical direction" data-kn="ತಾಂತ್ರಿಕ ನಿರ್ದೇಶನ">Technical direction</h3>
-            <p data-en="A joined-up run of show, crew coordination and cue calling from setup through strike." data-kn="ಸೆಟ್‌ಅಪ್‌ನಿಂದ ತೆರವುಗೊಳಿಸುವವರೆಗೆ ಕಾರ್ಯಕ್ರಮ ನಿರ್ವಹಣೆ, ತಂಡದ ಸಮನ್ವಯ ಮತ್ತು ಕ್ಯೂ ನಿರ್ವಹಣೆ.">A joined-up run of show, crew coordination and cue calling from setup through strike.</p>
+            <p data-en="From rehearsal to curtain call, coordinate the crew, cue sheet and scene changes with the director." data-kn="ಅಭ್ಯಾಸದಿಂದ ಅಂತಿಮ ನಮಸ್ಕಾರದವರೆಗೆ, ನಿರ್ದೇಶಕರೊಂದಿಗೆ ತಂಡ, ಕ್ಯೂ ಪಟ್ಟಿ ಮತ್ತು ದೃಶ್ಯ ಬದಲಾವಣೆಗಳ ಸಮನ್ವಯ.">From rehearsal to curtain call, coordinate the crew, cue sheet and scene changes with the director.</p>
           </article>
           <article class="service-card reveal">
             <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16v12H4zM8 8V5h8v3M8 12h8m-8 4h5"/></svg></div>
@@ -495,23 +513,23 @@
     <section class="section" id="gallery">
       <div class="wrap">
         <div class="section-heading reveal">
-          <span class="eyebrow" data-en="A little stage magic" data-kn="ವೇದಿಕೆಯ ಮಾಯೆಯ ಒಂದು ನೋಟ">A little stage magic</span>
-          <h2 data-en="Light that tells a story." data-kn="ಕಥೆ ಹೇಳುವ ಬೆಳಕು.">Light that tells a story.</h2>
-          <p data-en="A visual moodboard for the worlds we love to build. Replace these sample images with your production photography." data-kn="ನಾವು ರೂಪಿಸಲು ಇಷ್ಟಪಡುವ ವೇದಿಕೆ ಲೋಕಗಳ ಒಂದು ದೃಶ್ಯ ಸಂಗ್ರಹ. ಈ ಮಾದರಿ ಚಿತ್ರಗಳ ಬದಲಿಗೆ ನಿಮ್ಮ ಕಾರ್ಯಕ್ರಮದ ಚಿತ್ರಗಳನ್ನು ಸೇರಿಸಿ.">A visual moodboard for the worlds we love to build. Replace these sample images with your production photography.</p>
+          <span class="eyebrow" data-en="Kannada rangabhumi, in light" data-kn="ಬೆಳಕಿನಲ್ಲಿ ಕನ್ನಡ ರಂಗಭೂಮಿ">Kannada rangabhumi, in light</span>
+          <h2 data-en="A stage for stories from here." data-kn="ನಮ್ಮ ನೆಲದ ಕಥೆಗಳಿಗೆ ಒಂದು ರಂಗ.">A stage for stories from here.</h2>
+          <p data-en="A moodboard for Kannada nataka, Mysuru stages and festival atmospheres. The current images are visual samples; replace them with your own production photographs." data-kn="ಕನ್ನಡ ನಾಟಕ, ಮೈಸೂರು ರಂಗ ಮತ್ತು ಉತ್ಸವದ ವಾತಾವರಣದ ಚಿತ್ರಸಂಗ್ರಹ. ಈಗಿರುವ ಚಿತ್ರಗಳು ಮಾದರಿ ಮಾತ್ರ; ನಿಮ್ಮ ನಿರ್ಮಾಣದ ಛಾಯಾಚಿತ್ರಗಳಿಂದ ಬದಲಿಸಿ.">A moodboard for Kannada nataka, Mysuru stages and festival atmospheres. The current images are visual samples; replace them with your own production photographs.</p>
         </div>
         <div class="gallery-filters" role="group" aria-label="Filter gallery">
           <button class="filter-button" type="button" data-filter="all" aria-pressed="true" data-en="All" data-kn="ಎಲ್ಲ">All</button>
-          <button class="filter-button" type="button" data-filter="drama" aria-pressed="false" data-en="Drama / Plays" data-kn="ನಾಟಕಗಳು">Drama / Plays</button>
-          <button class="filter-button" type="button" data-filter="music" aria-pressed="false" data-en="Musicals" data-kn="ಸಂಗೀತ ನಾಟಕ">Musicals</button>
-          <button class="filter-button" type="button" data-filter="culture" aria-pressed="false" data-en="Cultural events" data-kn="ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮ">Cultural events</button>
+          <button class="filter-button" type="button" data-filter="drama" aria-pressed="false" data-en="Kannada nataka" data-kn="ಕನ್ನಡ ನಾಟಕ">Kannada nataka</button>
+          <button class="filter-button" type="button" data-filter="music" aria-pressed="false" data-en="Music &amp; dance-drama" data-kn="ಸಂಗೀತ ಮತ್ತು ನೃತ್ಯನಾಟಕ">Music &amp; dance-drama</button>
+          <button class="filter-button" type="button" data-filter="culture" aria-pressed="false" data-en="Mysuru festivals" data-kn="ಮೈಸೂರು ಉತ್ಸವಗಳು">Mysuru festivals</button>
         </div>
         <div class="gallery-grid">
-          <article class="gallery-card" data-category="drama"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80" alt="Warm theatre stage under focused lights" loading="lazy"><div class="gallery-caption"><small data-en="Drama · Stage wash" data-kn="ನಾಟಕ · ವೇದಿಕೆ ಬೆಳಕು">Drama · Stage wash</small><h3 data-en="A world within the curtain" data-kn="ಪರದೆಯೊಳಗಿನ ಒಂದು ಲೋಕ">A world within the curtain</h3></div></article>
-          <article class="gallery-card" data-category="music"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80" alt="Live music performance with dramatic stage lighting" loading="lazy"><div class="gallery-caption"><small data-en="Musical · Live energy" data-kn="ಸಂಗೀತ · ನೇರ ಉತ್ಸಾಹ">Musical · Live energy</small><h3 data-en="Every beat in colour" data-kn="ಬಣ್ಣಗಳಲ್ಲೊಂದು ತಾಳ">Every beat in colour</h3></div></article>
-          <article class="gallery-card" data-category="culture"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=80" alt="Crowd enjoying a brightly lit live event" loading="lazy"><div class="gallery-caption"><small data-en="Cultural · Celebration" data-kn="ಸಾಂಸ್ಕೃತಿಕ · ಸಂಭ್ರಮ">Cultural · Celebration</small><h3 data-en="A night to remember" data-kn="ನೆನಪಿನಲ್ಲುಳಿಯುವ ರಾತ್ರಿ">A night to remember</h3></div></article>
-          <article class="gallery-card" data-category="drama"><img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1000&q=80" alt="A performer framed in soft theatrical light" loading="lazy"><div class="gallery-caption"><small data-en="Drama · In the spotlight" data-kn="ನಾಟಕ · ಬೆಳಕಿನ ಕೇಂದ್ರದಲ್ಲಿ">Drama · In the spotlight</small><h3 data-en="The moment before the line" data-kn="ಸಂಭಾಷಣೆಯ ಮುನ್ನದ ಕ್ಷಣ">The moment before the line</h3></div></article>
-          <article class="gallery-card" data-category="music"><img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=800&q=80" alt="Musicians performing live on stage" loading="lazy"><div class="gallery-caption"><small data-en="Musical · Sound &amp; light" data-kn="ಸಂಗೀತ · ಧ್ವನಿ ಮತ್ತು ಬೆಳಕು">Musical · Sound &amp; light</small><h3 data-en="Made to move together" data-kn="ಒಟ್ಟಾಗಿ ಮಿಡಿಯಲು">Made to move together</h3></div></article>
-          <article class="gallery-card" data-category="culture"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=80" alt="Outdoor event audience in bright concert lighting" loading="lazy"><div class="gallery-caption"><small data-en="Cultural · Open air" data-kn="ಸಾಂಸ್ಕೃತಿಕ · ಬಯಲು ವೇದಿಕೆ">Cultural · Open air</small><h3 data-en="The whole crowd, one feeling" data-kn="ಒಂದೇ ಭಾವದಲ್ಲಿ ಪ್ರೇಕ್ಷಕರು">The whole crowd, one feeling</h3></div></article>
+          <article class="gallery-card" data-category="drama"><img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=900&q=80" alt="Theatre stage with a warm, focused wash of light" loading="lazy"><div class="gallery-caption"><small data-en="Kannada nataka · Stage light" data-kn="ಕನ್ನಡ ನಾಟಕ · ವೇದಿಕೆ ಬೆಳಕು">Kannada nataka · Stage light</small><h3 data-en="A story unfolds in light" data-kn="ಬೆಳಕಿನಲ್ಲಿ ತೆರೆದುಕೊಳ್ಳುವ ಕಥೆ">A story unfolds in light</h3></div></article>
+          <article class="gallery-card" data-category="music"><img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=80" alt="Live music performance with dramatic stage lighting" loading="lazy"><div class="gallery-caption"><small data-en="Music &amp; dance-drama" data-kn="ಸಂಗೀತ ಮತ್ತು ನೃತ್ಯನಾಟಕ">Music &amp; dance-drama</small><h3 data-en="Rhythm, gesture, colour" data-kn="ಲಯ, ಭಾವ, ಬಣ್ಣ">Rhythm, gesture, colour</h3></div></article>
+          <article class="gallery-card" data-category="culture"><img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=900&q=80" alt="Audience gathered for a brightly lit cultural event" loading="lazy"><div class="gallery-caption"><small data-en="Mysuru festivals · Celebration" data-kn="ಮೈಸೂರು ಉತ್ಸವ · ಸಂಭ್ರಮ">Mysuru festivals · Celebration</small><h3 data-en="A city gathers to celebrate" data-kn="ಸಂಭ್ರಮಕ್ಕೆ ಸೇರುವ ನಗರ">A city gathers to celebrate</h3></div></article>
+          <article class="gallery-card" data-category="drama"><img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?auto=format&fit=crop&w=1000&q=80" alt="A performer framed in soft theatrical light" loading="lazy"><div class="gallery-caption"><small data-en="Nataka · In the spotlight" data-kn="ನಾಟಕ · ಬೆಳಕಿನ ಕೇಂದ್ರದಲ್ಲಿ">Nataka · In the spotlight</small><h3 data-en="A pause before the dialogue" data-kn="ಸಂಭಾಷಣೆಯ ಮುನ್ನದ ವಿರಾಮ">A pause before the dialogue</h3></div></article>
+          <article class="gallery-card" data-category="music"><img src="https://images.unsplash.com/photo-1501612780327-45045538702b?auto=format&fit=crop&w=800&q=80" alt="Musicians performing live on stage" loading="lazy"><div class="gallery-caption"><small data-en="Stage music · Sound &amp; light" data-kn="ವೇದಿಕೆ ಸಂಗೀತ · ಧ್ವನಿ ಮತ್ತು ಬೆಳಕು">Stage music · Sound &amp; light</small><h3 data-en="Music carries the scene" data-kn="ದೃಶ್ಯವನ್ನು ಹೊತ್ತೊಯ್ಯುವ ಸಂಗೀತ">Music carries the scene</h3></div></article>
+          <article class="gallery-card" data-category="culture"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=900&q=80" alt="Outdoor event audience in bright concert lighting" loading="lazy"><div class="gallery-caption"><small data-en="Open-air stage · Mysuru" data-kn="ಬಯಲು ರಂಗ · ಮೈಸೂರು">Open-air stage · Mysuru</small><h3 data-en="Many voices, one gathering" data-kn="ಹಲವು ಧ್ವನಿಗಳ ಹಬ್ಬ">Many voices, one gathering</h3></div></article>
         </div>
       </div>
     </section>
@@ -519,15 +537,15 @@
     <section class="section process-section" id="process">
       <div class="wrap">
         <div class="section-heading reveal">
-          <span class="eyebrow" data-en="On &amp; off stage" data-kn="ವೇದಿಕೆಯ ಮೇಲೆ ಮತ್ತು ಹಿಂದೆ">On &amp; off stage</span>
-          <h2 data-en="The work behind the wonder." data-kn="ಮಾಯೆಯ ಹಿಂದಿನ ಪರಿಶ್ರಮ.">The work behind the wonder.</h2>
-          <p data-en="A good show feels effortless because every detail has been thought through before the house lights go down." data-kn="ಸಭಾಂಗಣದ ಬೆಳಕು ಆರಿಸುವ ಮುನ್ನವೇ ಪ್ರತಿಯೊಂದು ವಿವರವನ್ನು ಯೋಚಿಸಿರುವುದರಿಂದ ಉತ್ತಮ ಪ್ರದರ್ಶನ ಸುಗಮವಾಗಿ ಮೂಡುತ್ತದೆ.">A good show feels effortless because every detail has been thought through before the house lights go down.</p>
+          <span class="eyebrow" data-en="Before the curtain rises" data-kn="ಪರದೆ ಏರುವ ಮುನ್ನ">Before the curtain rises</span>
+          <h2 data-en="The rangabhumi comes alive together." data-kn="ಒಟ್ಟಾಗಿ ಜೀವಂತವಾಗುವ ರಂಗಭೂಮಿ.">The rangabhumi comes alive together.</h2>
+          <p data-en="From rigging and Kannada dialogue checks to cue-to-cue rehearsal, every backstage hand helps the story reach its audience." data-kn="ರಿಗಿಂಗ್‌ನಿಂದ ಕನ್ನಡ ಸಂಭಾಷಣೆಯ ಧ್ವನಿ ಪರೀಕ್ಷೆ, ಕ್ಯೂ ಅಭ್ಯಾಸದವರೆಗೆ—ತೆರೆ ಹಿಂದಿನ ಪ್ರತಿಯೊಂದು ಕೈ ಕಥೆಯನ್ನು ಪ್ರೇಕ್ಷಕರಿಗೆ ತಲುಪಿಸುತ್ತದೆ.">From rigging and Kannada dialogue checks to cue-to-cue rehearsal, every backstage hand helps the story reach its audience.</p>
         </div>
         <div class="process-grid">
-          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=80" alt="Event crew preparing a live-show stage" loading="lazy"><div class="process-content"><span>01 / PREPARE</span><h3 data-en="The rig goes up" data-kn="ವೇದಿಕೆ ಸಿದ್ಧವಾಗುತ್ತದೆ">The rig goes up</h3><p data-en="Safe, considered setup for the room and the show." data-kn="ಸ್ಥಳ ಮತ್ತು ಪ್ರದರ್ಶನಕ್ಕೆ ತಕ್ಕ ಸುರಕ್ಷಿತ ಸಿದ್ಧತೆ.">Safe, considered setup for the room and the show.</p></div></article>
-          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=80" alt="Audio equipment prepared for sound check" loading="lazy"><div class="process-content"><span>02 / LISTEN</span><h3 data-en="Sound takes shape" data-kn="ಧ್ವನಿ ರೂಪುಗೊಳ್ಳುತ್ತದೆ">Sound takes shape</h3><p data-en="A careful check of voices, levels and acoustics." data-kn="ಧ್ವನಿ, ಮಟ್ಟ ಮತ್ತು ಅಕೌಸ್ಟಿಕ್ಸ್‌ನ ಸೂಕ್ಷ್ಮ ಪರೀಕ್ಷೆ.">A careful check of voices, levels and acoustics.</p></div></article>
-          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" alt="Performer getting ready for a live stage" loading="lazy"><div class="process-content"><span>03 / REHEARSE</span><h3 data-en="Cues find their rhythm" data-kn="ಕ್ಯೂಗಳಿಗೆ ಲಯ ಸಿಗುತ್ತದೆ">Cues find their rhythm</h3><p data-en="Working with performers to get the timing right." data-kn="ಸರಿಯಾದ ಸಮಯಕ್ಕಾಗಿ ಕಲಾವಿದರೊಂದಿಗೆ ಅಭ್ಯಾಸ.">Working with performers to get the timing right.</p></div></article>
-          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=80" alt="A live audience enjoying the finished show" loading="lazy"><div class="process-content"><span>04 / DELIVER</span><h3 data-en="The room comes alive" data-kn="ಸಭಾಂಗಣ ಜೀವಂತವಾಗುತ್ತದೆ">The room comes alive</h3><p data-en="Steady hands at the desk, present for every moment." data-kn="ಪ್ರತಿ ಕ್ಷಣಕ್ಕೂ ಸಿದ್ಧವಾಗಿರುವ ನಿಯಂತ್ರಣ ತಂಡ.">Steady hands at the desk, present for every moment.</p></div></article>
+          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?auto=format&fit=crop&w=700&q=80" alt="Event crew preparing a live-show stage" loading="lazy"><div class="process-content"><span data-en="01 / PREPARE" data-kn="01 / ಸಿದ್ಧತೆ">01 / PREPARE</span><h3 data-en="The stage takes shape" data-kn="ರೂಪುಗೊಳ್ಳುವ ವೇದಿಕೆ">The stage takes shape</h3><p data-en="Rigging and layout planned around the venue and nataka." data-kn="ವೇದಿಕೆ ಮತ್ತು ನಾಟಕಕ್ಕೆ ತಕ್ಕ ರಿಗಿಂಗ್ ಹಾಗೂ ವಿನ್ಯಾಸ.">Rigging and layout planned around the venue and nataka.</p></div></article>
+          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=700&q=80" alt="Audio equipment prepared for sound check" loading="lazy"><div class="process-content"><span data-en="02 / SOUND CHECK" data-kn="02 / ಧ್ವನಿ ಪರೀಕ್ಷೆ">02 / SOUND CHECK</span><h3 data-en="Every word, in balance" data-kn="ಸಮತೋಲನದ ಪ್ರತಿಯೊಂದು ಮಾತು">Every word, in balance</h3><p data-en="Tune microphones for dialogue, music and the room's acoustics." data-kn="ಸಂಭಾಷಣೆ, ಸಂಗೀತ ಮತ್ತು ಸಭಾಂಗಣದ ಧ್ವನಿಗೆ ಮೈಕ್ ಹೊಂದಾಣಿಕೆ.">Tune microphones for dialogue, music and the room's acoustics.</p></div></article>
+          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=80" alt="Performer getting ready for a live stage" loading="lazy"><div class="process-content"><span data-en="03 / REHEARSE" data-kn="03 / ಅಭ್ಯಾಸ">03 / REHEARSE</span><h3 data-en="Cues follow the scene" data-kn="ದೃಶ್ಯವನ್ನು ಹಿಂಬಾಲಿಸುವ ಕ್ಯೂಗಳು">Cues follow the scene</h3><p data-en="Run transitions with performers and the nataka director." data-kn="ಕಲಾವಿದರು ಮತ್ತು ನಾಟಕ ನಿರ್ದೇಶಕರೊಂದಿಗೆ ದೃಶ್ಯ ಬದಲಾವಣೆಗಳ ಅಭ್ಯಾಸ.">Run transitions with performers and the nataka director.</p></div></article>
+          <article class="process-card reveal"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=80" alt="A live audience enjoying the finished show" loading="lazy"><div class="process-content"><span data-en="04 / SHOWTIME" data-kn="04 / ಪ್ರದರ್ಶನ">04 / SHOWTIME</span><h3 data-en="The audience joins in" data-kn="ಕಥೆಯೊಳಗೆ ಸೇರುವ ಪ್ರೇಕ್ಷಕರು">The audience joins in</h3><p data-en="A focused crew at the console, present through every scene." data-kn="ಪ್ರತಿ ದೃಶ್ಯದಲ್ಲೂ ಗಮನವಿರುವ ನಿಯಂತ್ರಣ ತಂಡ.">A focused crew at the console, present through every scene.</p></div></article>
         </div>
       </div>
     </section>
@@ -611,7 +629,7 @@
 
   <footer>
     <div class="wrap footer-main">
-      <a class="brand" href="#top"><span class="brand-mark">MM</span><span class="brand-name">LIGHTS &amp; SOUNDS<small>MYSURU · KARNATAKA</small></span></a>
+      <a class="brand" href="#top"><span class="brand-mark">MM</span><span class="brand-name">LIGHTS &amp; SOUNDS<small>MYSURU · RANGABHUMI</small></span></a>
       <span class="footer-copy">© <span id="year"></span> MM Lights &amp; Sounds. <span data-en="Made for moments that matter." data-kn="ಅಮೂಲ್ಯ ಕ್ಷಣಗಳಿಗಾಗಿ.">Made for moments that matter.</span></span>
       <div class="footer-links"><a href="#story" data-en="Our story" data-kn="ನಮ್ಮ ಕಥೆ">Our story</a><a href="#services" data-en="Services" data-kn="ಸೇವೆಗಳು">Services</a><a href="#contact" data-en="Contact" data-kn="ಸಂಪರ್ಕಿಸಿ">Contact</a></div>
     </div>
